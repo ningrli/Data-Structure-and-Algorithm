@@ -1,0 +1,14 @@
+﻿  Sort_main.cpp
+D:\NingLi\数据结构与算法（C++版）\data structures and algorithms\02_Sort_Algorithm\Sort_Algorithm\Sort_Algorithm\Sort_main.cpp(12,20): warning C4018: “<”: 有符号/无符号不匹配
+  mySort.cpp
+D:\NingLi\数据结构与算法（C++版）\data structures and algorithms\02_Sort_Algorithm\Sort_Algorithm\Sort_Algorithm\mySort.cpp(29,20): warning C4018: “<”: 有符号/无符号不匹配
+D:\NingLi\数据结构与算法（C++版）\data structures and algorithms\02_Sort_Algorithm\Sort_Algorithm\Sort_Algorithm\mySort.cpp(31,25): warning C4018: “<”: 有符号/无符号不匹配
+D:\NingLi\数据结构与算法（C++版）\data structures and algorithms\02_Sort_Algorithm\Sort_Algorithm\Sort_Algorithm\mySort.cpp(44,20): warning C4018: “<”: 有符号/无符号不匹配
+D:\NingLi\数据结构与算法（C++版）\data structures and algorithms\02_Sort_Algorithm\Sort_Algorithm\Sort_Algorithm\mySort.cpp(59,30): warning C4018: “<”: 有符号/无符号不匹配
+D:\NingLi\数据结构与算法（C++版）\data structures and algorithms\02_Sort_Algorithm\Sort_Algorithm\Sort_Algorithm\mySort.cpp(97,21): warning C4018: “<”: 有符号/无符号不匹配
+D:\NingLi\数据结构与算法（C++版）\data structures and algorithms\02_Sort_Algorithm\Sort_Algorithm\Sort_Algorithm\mySort.cpp(122,20): warning C4018: “<”: 有符号/无符号不匹配
+D:\NingLi\数据结构与算法（C++版）\data structures and algorithms\02_Sort_Algorithm\Sort_Algorithm\Sort_Algorithm\mySort.cpp(126,20): warning C4018: “<”: 有符号/无符号不匹配
+D:\NingLi\数据结构与算法（C++版）\data structures and algorithms\02_Sort_Algorithm\Sort_Algorithm\Sort_Algorithm\mySort.cpp(130,20): warning C4018: “<”: 有符号/无符号不匹配
+D:\NingLi\数据结构与算法（C++版）\data structures and algorithms\02_Sort_Algorithm\Sort_Algorithm\Sort_Algorithm\mySort.cpp(131,21): warning C4018: “<”: 有符号/无符号不匹配
+  正在生成代码...
+  Sort_Algorithm.vcxproj -> D:\NingLi\数据结构与算法（C++版）\data structures and algorithms\02_Sort_Algorithm\Sort_Algorithm\Debug\Sort_Algorithm.exe
